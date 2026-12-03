@@ -7,3 +7,5 @@ create table if not exists public.produtos (
   preco numeric(12, 2) not null check (preco >= 0),
   created_at timestamptz not null default now()
 );
+
+ALTER TABLE public.produtos ENABLE ROW LEVEL SECURITY;
